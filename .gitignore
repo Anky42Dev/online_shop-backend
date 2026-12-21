@@ -34,3 +34,13 @@ build/
 -e
 ### Environment secrets ###
 .env
+
+# Local secrets and generated data
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks

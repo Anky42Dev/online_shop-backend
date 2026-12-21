@@ -26,7 +26,7 @@ Java 21, Spring Boot, Spring Security, Spring Data JPA, PostgreSQL, Flyway, MapS
 
 ## Getting started
 
-Prepare a fresh development environment and review the configuration before running containers. Use a local, untracked environment configuration derived from the example; do not commit credentials.
+Prepare a fresh development environment and review [security setup](SECURITY_SETUP.md) before running containers. Use a local, untracked environment configuration derived from the example; do not commit credentials.
 
 ```bash
 docker compose up --build
